@@ -62,5 +62,5 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ---
 
-[1.0.0]: https://github.com/t4hdqm4ckx-cell/po-req-agent/releases/tag/v1.0.0
-[Unreleased]: https://github.com/t4hdqm4ckx-cell/po-req-agent/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/kamilkolacek/po-req-agent/releases/tag/v1.0.0
+[Unreleased]: https://github.com/kamilkolacek/po-req-agent/compare/v1.0.0...HEAD

@@ -64,4 +64,4 @@
 
 ---
 
-*Last updated: 2026-05-29 · [github.com/t4hdqm4ckx-cell/po-req-agent](https://github.com/t4hdqm4ckx-cell/po-req-agent)*
+*Last updated: 2026-05-29 · [github.com/kamilkolacek/po-req-agent](https://github.com/kamilkolacek/po-req-agent)*
