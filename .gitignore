@@ -40,3 +40,6 @@ data/input/*.csv
 *.log
 *.txt
 !docs/
+
+# Nested copy of this repo (separate .git)
+po-req-agent-bundle/
